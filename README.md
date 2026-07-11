@@ -1,33 +1,44 @@
 <h3 align="center">Hi, I'm Rakshan 👋</h3>
 
+<table>
+<tr>
+<td width="260" align="center" valign="top">
+  <img src="./profile.png" width="240" style="border-radius: 8px;" />
+</td>
+<td valign="top">
+
 ```
-. ===+====--------%%+%%=---::::::+-=-==+ -    rakshan@devbuild
-:.--:-==:-==--=---%@%%%+--=+:---:--+-=-++=    ------------------------
-=: ...-=--===-==--*%@%%+---+=--::::+::-*+.    .OS: .................. Full-Stack Developer
--:.:..-=: :==--=--*%@%*+----.:-:::-+:.-*+=    .Uptime: ............... ~2 years, shipping in prod
-=.:...:+: .-=----=**%%*+-.:--=-:::-+-==- -    .Host: ................. Remote | Hyderabad, India
-:.-- ..=.-.------=**%%*+:  :--=--:--.--=--    .Kernel: ............... Java 21 / Node.js
-.--: . -:..:..=--=+*%%*+:...---::-:::==+::    .IDE: ................... VS Code, IntelliJ IDEA
- =-    :: :::.---=**%**+:: .-----:-:--== :
-::.   .::.-:.:=+*%%%***++=:.:---==.--===:=    .Languages.Backend: .... Java, Spring Boot, FastAPI
-: ..  ..:.::=*%%%%%%%%%%**+-----+%----+-..    .Languages.Frontend: ... React, Next.js, TypeScript
--..   :...:=%@%%%%%@%%%%%@%+-:--+%=--:--==    .Languages.Data: ....... PostgreSQL, Redis, Pinecone
-::..  :: .-%%@@%%*+==---==**=---+*=-==-..:    .Languages.AI: ......... LLM APIs, RAG, AI Agents
-:..:: -=. -%@%*+=--:::....-**=--+*---:-. .
-: .:=-.:: :%%*===-:::-===-:+*+--**=--::. :    .Currently: ............ Building AI-native SaaS tools
-- .:=--:..:+@*+***+++***+=--++:-**--=::...    .Exploring: ............. Spring Security, Agent design
--.-+=..==.:-%%+***+*=====::.:=--**------=-    .DevOps: ................ AWS Lambda, Docker, CI/CD
--:==....=:--=%+===++:.---::..::=**=-:-+-=*
-:.=:.==:--.--++====++==-==--.::-**--===-=*    - Contact -
-::-.-===:- :--=+++**+==-==--::::*+--=---=+    .Email: ................. rakshanch0004@gmail.com
-:-:.===::-..=.:+++++=+=-::--:.::*+=-=---=+    .LinkedIn: .............. rakshan-chintala-08965521a
-:=:-++-:+=:.:----+++++=====---::**------=+    .GitHub: ................ Rakshan0004
-++:=++-=:.--.---+*******+=---%=:=+--=--=++    .Portfolio: ............. rakshan-3-d-portfolio.vercel.app
-*+:++=-::=::-+*%@*++**++=----*%----:---*%%
-++:++=:-==+*%%@@%*++++++===--*%+===+=--===    - GitHub Stats -
-:-:++=+*%%%%%%%%%*=======-::=*%*+==+***+=-    .Repos: ......... see stats card below
--:=*%%@%*%%%%%%%%%=--:::::-+%%@*+++++****+    .Focus: .......... Full-Stack + AI Engineering
+rakshan@devbuild
+------------------------
+.OS: .................. Full-Stack Developer
+.Uptime: ............... ~2 years, shipping in prod
+.Host: ................. Remote | Hyderabad, India
+.Kernel: ............... Java 21 / Node.js
+.IDE: ................... VS Code, IntelliJ IDEA
+
+.Languages.Backend: .... Java, Spring Boot, FastAPI
+.Languages.Frontend: ... React, Next.js, TypeScript
+.Languages.Data: ....... PostgreSQL, Redis, Pinecone
+.Languages.AI: ......... LLM APIs, RAG, AI Agents
+
+.Currently: ............ Building AI-native SaaS tools
+.Exploring: ............. Spring Security, Agent design
+.DevOps: ................ AWS Lambda, Docker, CI/CD
+
+- Contact -
+.Email: ................. rakshanch0004@gmail.com
+.LinkedIn: .............. rakshan-chintala-08965521a
+.GitHub: ................ Rakshan0004
+.Portfolio: ............. rakshan-3-d-portfolio.vercel.app
+
+- GitHub Stats -
+.Repos: ......... see stats card below
+.Focus: .......... Full-Stack + AI Engineering
 ```
+
+</td>
+</tr>
+</table>
 
 <br>
 
